@@ -1,6 +1,54 @@
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap');
+/* ===========================
+   Chế độ nằm ngang (landscape) cho mobile
+=========================== */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  html, body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  .wrapper {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    transform: scale(1);
+  }
+
+  .formInput {
+    width: 80%;
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 15px;
+  }
+
+  .boxLine {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .boxCar img {
+    width: 300px;
+  }
+
+  .textLetter .contentLetter {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .wrapperLetterForm .formLetter {
+    width: 80%;
+    height: auto;
+  }
+}
+
 /* ====== Responsive cho mobile ====== */
 @media screen and (max-width: 768px) {
   .formInput {
