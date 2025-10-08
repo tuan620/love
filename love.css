@@ -1,6 +1,120 @@
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap');
+/* ====== Responsive cho mobile ====== */
+@media screen and (max-width: 768px) {
+  .formInput {
+    width: 85%;
+    top: 5%;
+    padding: 10px;
+    border-radius: 15px;
+  }
+
+  .boxHands h1 {
+    font-size: 36px;
+  }
+
+  .boxSlider {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+  }
+
+  .listSlider {
+    width: 150px;
+    height: 80px;
+  }
+
+  .listSlider img {
+    width: 150px;
+    height: 80px;
+  }
+
+  .left, .right {
+    font-size: 22px;
+    top: 45%;
+    left: 10px;
+    right: 10px;
+  }
+
+  .boxHandsInput {
+    width: 90%;
+    top: 30px;
+    right: 0;
+  }
+
+  .boxHandsInput input {
+    font-size: 16px;
+  }
+
+  .buttonLove {
+    margin-top: 15px;
+    transform: translateY(0);
+  }
+
+  .boxCar img {
+    width: 250px;
+  }
+
+  .boxHeart {
+    height: 80vh;
+  }
+
+  .boxLine {
+    width: 100%;
+  }
+
+  .ground-line span {
+    margin-right: 10px;
+  }
+
+  .wrapperLetterForm .formLetter {
+    width: 90%;
+    height: auto;
+  }
+
+  .textLetter h2 {
+    font-size: 24px;
+  }
+
+  .textLetter .contentLetter {
+    font-size: 16px;
+    padding: 5px;
+  }
+
+  .mewmew1, .mewmew2 {
+    width: 60px;
+  }
+}
+
+/* ====== Responsive cho màn hình rất nhỏ (<480px) ====== */
+@media screen and (max-width: 480px) {
+  .boxHands h1 {
+    font-size: 28px;
+  }
+
+  .listSlider {
+    width: 120px;
+    height: 70px;
+  }
+
+  .boxCar img {
+    width: 200px;
+  }
+
+  .formInput {
+    top: 10%;
+  }
+
+  .textLetter h2 {
+    font-size: 20px;
+  }
+
+  .textLetter .contentLetter {
+    font-size: 14px;
+  }
+}
+
 *{
     padding: 0;
     margin: 0;
