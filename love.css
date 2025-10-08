@@ -304,8 +304,8 @@ body{
     display: flex;
     position: relative;
     top: 15px;
-    right: -100%;
-    width: 50%;
+    right: -200%;
+    width: 90%;
     animation: boxInputHands 1s 9s forwards ease-in;
 }
 @keyframes boxInputHands{
