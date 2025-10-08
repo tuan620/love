@@ -121,6 +121,7 @@
     box-sizing: border-box;
 }
 body{
+    background: #ffb7e4;
     overflow: hidden;
 }
 .wrapper{
@@ -694,6 +695,10 @@ body{
     justify-content: center;
     align-items: center;
 }
+.formLetter{
+    background: #ffb6c1;
+}
+
 .boxLetter .formLetter{
     position: relative;
     width: 600px;
@@ -830,4 +835,44 @@ body{
 }
 .mewmew1 img, .mewmew2 img{
     width: 100%;
+}
+/* ===== Nút biến thành trái tim khi nhấn ===== */
+.buttonLove.clicked .cricleBtn {
+  background: #ff4d6d;
+  transform: scale(1.2) rotate(45deg);
+  box-shadow: 0 0 20px #ff4d6d;
+  transition: all 0.5s ease;
+}
+
+.buttonLove.clicked .cricleBtn::before,
+.buttonLove.clicked .cricleBtn::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: #ff4d6d;
+  border-radius: 50%;
+}
+
+.buttonLove.clicked .cricleBtn::before {
+  top: -20px;
+  left: 0;
+}
+
+.buttonLove.clicked .cricleBtn::after {
+  left: 20px;
+  top: 0;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1.2) rotate(45deg);
+  }
+  50% {
+    transform: scale(1.4) rotate(45deg);
+  }
+}
+
+.buttonLove.clicked .cricleBtn {
+  animation: heartbeat 0.8s infinite;
 }
